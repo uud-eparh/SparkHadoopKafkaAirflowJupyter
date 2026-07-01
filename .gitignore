@@ -1,0 +1,80 @@
+# ============================================
+# Логи и временные файлы Airflow
+# ============================================
+airflow/logs/
+airflow/dags/*.pyc
+airflow/dags/__pycache__/
+airflow/plugins/__pycache__/
+*.log
+
+# ============================================
+# Данные Jupyter (ноутбуки и чекпоинты)
+# ============================================
+jupyter/notebooks/.ipynb_checkpoints/
+jupyter/notebooks/*.ipynb_checkpoints/
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ============================================
+# Системные и IDE файлы
+# ============================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.iml
+
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ============================================
+# Docker
+# ============================================
+*.pid
+docker-compose.override.yml
+
+# ============================================
+# Секреты и конфиденциальные данные
+# ============================================
+.env
+*.pem
+*.key
+*.crt
+config/airflow.cfg
+config/webserver_config.py
+
+# ============================================
+# Временные файлы и архивы
+# ============================================
+*.tmp
+*.temp
+*.bak
+*.tar.gz
+*.zip
+*.7z
+
+# ============================================
+# Данные томов (опционально - для безопасности)
+# ============================================
+postgres-data/
+mongo-data/
+spark-data/
+namenode-data/
+datanode-data/
+kafka-data/

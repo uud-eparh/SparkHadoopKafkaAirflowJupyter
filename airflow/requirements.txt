@@ -1,0 +1,16 @@
+# Базовые пакеты
+apache-airflow==3.2.2
+
+# Плагины
+airflow-code-editor
+
+# Провайдеры (только необходимые)
+apache-airflow-providers-apache-spark
+apache-airflow-providers-postgres
+apache-airflow-providers-mongo
+apache-airflow-providers-http
+
+# Дополнительные зависимости
+pandas
+numpy
+pyspark
