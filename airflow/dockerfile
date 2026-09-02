@@ -1,21 +1,15 @@
 FROM apache/airflow:3.2.2
 
 USER root
-RUN apt-get update && \
-    apt-get install -y --no-install-recommends \
+RUN apt-get update && apt-get install -y \
     libkrb5-dev \
     gcc \
     g++ \
     && rm -rf /var/lib/apt/lists/*
 USER airflow
 
-# Установка базовых зависимостей
-COPY requirements-base.txt .
-RUN pip install --no-cache-dir -r requirements-base.txt
-
-# Установка дополнительных зависимостей
-COPY requirements-extra.txt .
-RUN pip install --no-cache-dir -r requirements-extra.txt || true
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
 
 COPY plugins/ /opt/airflow/plugins/
 COPY dags/ /opt/airflow/dags/

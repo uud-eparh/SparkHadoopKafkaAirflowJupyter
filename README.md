@@ -193,6 +193,7 @@ docker compose ps
 > **Важно:** Пароль для Airflow генерируется автоматически при первом запуске. Чтобы получить его, выполните:
 > ```bash
 > docker compose logs airflow-api-server | grep -m1 'Password for user'
+> docker compose logs airflow | grep -m1 'Password for user'
 > ```
 > Или найдите строку в логах: `Simple auth manager | Password for user 'admin': <пароль>`
 
